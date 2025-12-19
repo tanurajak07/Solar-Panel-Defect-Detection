@@ -1,0 +1,39 @@
+Dataset Name: PV Panel Defect Dataset
+
+Description:
+This dataset contains images of solar panels with different surface and electrical defects.
+It is intended for image classification and defect detection tasks.
+
+Classes:
+1. Clean
+2. Dusty
+3. Snow-Covered
+4. Bird-drop
+5. Electrical-damage
+6. Physical-Damage
+
+Dataset Structure:
+/model
+ └── final_model.onnx
+/code
+ ├── train.py
+ ├── preprocess.py
+ ├── export_onnx.py
+ └── infer.py
+/data
+ └── dataset_info.txt
+/logs
+ └── training_logs.txt
+README.md
+requirements.txt
+
+Each class has its own subfolder inside train, val, and test directories.
+
+Image Format:
+- JPG
+- PNG
+
+Use Case:
+- Deep Learning
+- CNN-based Image Classification
+- Computer Vision Research
