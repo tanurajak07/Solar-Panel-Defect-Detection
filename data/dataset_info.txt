@@ -1,0 +1,22 @@
+Dataset Name:
+PV Panel Defect Dataset
+
+Source:
+https://www.kaggle.com/datasets/alicjalena/pv-panel-defect-dataset
+
+Description:
+Labeled RGB images of solar panels showing defects.
+
+Classes:
+- crack
+- dust
+- snow
+- normal
+
+Preprocessing:
+- Resize to 224x224
+- Normalization
+- Data augmentation
+
+Synthetic Data Logic:
+Data augmentation simulates real-world variations like orientation and lighting.
