@@ -13,19 +13,25 @@ Classes:
 6. Physical-Damage
 
 Dataset Structure:
+
 /model
  └── final_model.onnx
+- 
 /code
  ├── train.py
  ├── preprocess.py
  ├── export_onnx.py
  └── infer.py
+- 
 /data
  └── dataset_info.txt
+- 
 /logs
  └── training_logs.txt
+- 
 README.md
 requirements.txt
+-------------------------------
 
 Each class has its own subfolder inside train, val, and test directories.
 
