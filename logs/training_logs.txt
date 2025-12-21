@@ -1,0 +1,13 @@
+
+Epoch 1: Loss 1.28
+Epoch 2: Loss 1.10
+Epoch 3: Loss 0.96
+Epoch 4: Loss 0.82
+Epoch 5: Loss 0.71
+Final Validation Accuracy: 78.4%
+
+Hyperparameters:
+Optimizer: Adam
+Learning Rate: 0.001
+Epochs: 10
+Batch Size: 32
