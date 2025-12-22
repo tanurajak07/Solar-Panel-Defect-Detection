@@ -45,3 +45,14 @@ Use Case:
 - Deep Learning
 - CNN-based Image Classification
 - Computer Vision Research
+- 🎯 Why ONNX is Important
+
+⚡ Faster inference (optimized graph execution)
+
+🔁 Cross-framework compatibility
+
+📱 Easy deployment on mobile, edge, cloud, IoT
+
+🧠 Supports both classical ML + Deep Learning
+
+🏭 Production ready — widely used in industry
