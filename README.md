@@ -44,8 +44,9 @@ Image Format:
 Use Case:
 - Deep Learning
 - CNN-based Image Classification
-- Computer Vision Research
-- 🎯 Why ONNX is Important
+- Computer Vision Research 
+ONNX
+-       Why ONNX is Important
 
 ⚡ Faster inference (optimized graph execution)
 
