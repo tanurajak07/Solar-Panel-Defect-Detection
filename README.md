@@ -6,6 +6,8 @@ It is intended for image classification and defect detection tasks.
 
 dataset link - https://www.kaggle.com/datasets/alicjalena/pv-panel-defect-dataset
 
+webpage prototype - https://solarguarddetect.netlify.app/
+
 Classes:
 1. Clean
 2. Dusty
